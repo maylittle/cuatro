@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Tienda de Ropa"
+version = "1.0.0"
+id = "artifacts/tienda-ropa"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24677
+
+[services.development]
+run = "pnpm --filter @workspace/tienda-ropa run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/tienda-ropa", "run", "build" ]
+publicDir = "artifacts/tienda-ropa/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24677"
+BASE_PATH = "/"

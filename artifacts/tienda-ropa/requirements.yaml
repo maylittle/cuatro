@@ -1,0 +1,22 @@
+packages:
+  "framer-motion": "For elegant page transitions and micro-interactions"
+  "uuid": "For generating cart session IDs"
+  "@types/uuid": "Types for uuid"
+
+images:
+  - path: "artifacts/tienda-ropa/public/images/hero-fashion.png"
+    description: "High fashion editorial photography, minimalist elegant composition, woman in chic modern clothing, neutral beige and white tones, studio lighting"
+    aspect_ratio: "16:9"
+  - path: "artifacts/tienda-ropa/public/images/category-dresses.png"
+    description: "Elegant silk dress on a minimalist mannequin or model, soft lighting, luxury boutique aesthetic, neutral background"
+    aspect_ratio: "3:4"
+  - path: "artifacts/tienda-ropa/public/images/category-accessories.png"
+    description: "Minimalist luxury leather handbag and gold jewelry arranged elegantly on a marble plinth, high-end commercial product photography"
+    aspect_ratio: "3:4"
+  - path: "artifacts/tienda-ropa/public/images/category-outerwear.png"
+    description: "High-end tailored wool coat, neutral colors, sophisticated fashion photography, clean studio background"
+    aspect_ratio: "3:4"
+
+notes:
+  - "Assuming generated API hooks from @workspace/api-client-react are fully functional"
+  - "Cart session is managed via UUID stored in localStorage"
